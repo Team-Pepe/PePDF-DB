@@ -1,0 +1,14 @@
+# Ignorar archivos de configuración sensibles
+.env
+
+# Ignorar datos de la base de datos
+pepdf_data/
+
+# Ignorar archivos temporales de Docker
+*.pid
+*.log
+*.tmp
+
+# Ignorar archivos de backup SQL
+*.dump
+*.bak

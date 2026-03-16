@@ -1,0 +1,12 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg15
+    environment:
+      POSTGRES_DB: pepdf_db
+      POSTGRES_USER: pepdf_user
+      POSTGRES_PASSWORD: pepdf_pass
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./pepdf_data:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql
