@@ -25,12 +25,3 @@ CREATE TRIGGER update_users_updated_at
 BEFORE UPDATE ON users
 FOR EACH ROW
 EXECUTE FUNCTION update_updated_at_column();
-
--- Insertar un usuario inicial (ejemplo admin)
-INSERT INTO users (username, email, password_hash, is_active)
-VALUES (
-    'admin',
-    'admin@example.com',
-    'admin123', 
-    TRUE
-);
